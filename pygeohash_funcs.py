@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة pygeohash لـ APL.
 
-مكتبة pygeohash للغة APL.
+مكتبة pygeohash — مكتبة pygeohash للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية pygeohash، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -84,12 +84,12 @@ PYGEOHASH_CONSTS = {
     "بيجيوهاش_ينتيروب_WEB_ميركاتور_LAT_LIMIT": "pygeohash.interop.WEB_MERCATOR_LAT_LIMIT",
 }
 
-IMPORT_MODULES = ['cgeohash.geohash_module', 'pygeohash', 'pygeohash.bounding_box', 'pygeohash.distances', 'pygeohash.geohash', 'pygeohash.geohash_types', 'pygeohash.interop', 'pygeohash.logging', 'pygeohash.neighbor', 'pygeohash.stats', 'pygeohash.types', 'pygeohash.viz']
+IMPORT_MODULES = ['pygeohash', 'pygeohash.bounding_box', 'pygeohash.distances', 'pygeohash.geohash', 'pygeohash.geohash_types', 'pygeohash.interop', 'pygeohash.logging', 'pygeohash.neighbor', 'pygeohash.stats', 'pygeohash.types', 'pygeohash.viz']
 IMPORT_CHECK = r"(?<![\w.])(?:pygeohash)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 PYGEOHASH_HELP = [
-    "# pygeohash - مكتبة pygeohash للغة APL",
+    "# pygeohash - مكتبة pygeohash — مكتبة pygeohash للغة APL للغة APL",
 ]
 
 _PYGEOHASH_TOKEN = re.compile(
