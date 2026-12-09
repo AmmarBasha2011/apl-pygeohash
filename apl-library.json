@@ -1,20 +1,20 @@
 {
-  "name": "pygeohash",
-  "package": "pygeohash",
-  "version": "1.0.0",
-  "title": "مكتبة pygeohash — مكتبة pygeohash للغة APL للغة APL",
-  "description": "مكتبة pygeohash للغة APL. كلمات عربية للغة APL تلف حزمة pygeohash.",
-  "entry": "pygeohash_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pygeohash"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pygeohash"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pygeohash"
+ "name": "pygeohash",
+ "package": "pygeohash",
+ "version": "1.0.0",
+ "title": "مكتبة pygeohash للغة APL",
+ "description": "مكتبة pygeohash للغة APL. كلمات عربية للغة APL تلف حزمة pygeohash.",
+ "entry": "pygeohash_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pygeohash"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pygeohash"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pygeohash"
 }
