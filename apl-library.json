@@ -3,7 +3,7 @@
  "package": "pygeohash",
  "version": "1.0.0",
  "title": "مكتبة pygeohash للغة APL",
- "description": "مكتبة pygeohash للغة APL. كلمات عربية للغة APL تلف حزمة pygeohash.",
+ "description": "التعامل مع رموز geohash بأسماء عربية: الحدود والمسافات والتحقق.",
  "entry": "pygeohash_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
