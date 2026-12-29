@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pygeohash للغة APL
 
 مكتبة pygeohash للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pygeohash`.
